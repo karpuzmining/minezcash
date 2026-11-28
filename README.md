@@ -33,7 +33,7 @@ Out of scope: running a pool, custody of anyone's funds, price or profit predict
 3. **Accurate and sourced.** Every number is sourced. Anything unconfirmed is marked `[verify]` until it's checked.
 4. **No profit promises.** Mining revenue depends on ZEC price, network hashrate, power cost and protocol changes, and halvings reduce it.
 5. **Lawful.** This is education about running mining hardware. Miners are responsible for following local law, including tax on mined coins.
-6. **Open source.** Code and configs are MIT-licensed ([LICENSE](LICENSE)). Guide text license: `TODO(Ryan): MIT for everything, or CC BY 4.0 for prose?`
+6. **Open source.** Code, configs and guide text are MIT-licensed ([LICENSE](LICENSE)). If we later want the prose easier to reuse on its own, we can dual-license the writing as CC BY 4.0.
 
 ## Repository layout
 
@@ -60,7 +60,7 @@ minezcash/
 
 ## Related repositories
 
-- **`minezcash-site`**: the static site for minezcash.org. It reads a copy of `data/pools.yaml` from this repo.
+- **[`minezcash-site`](https://github.com/karpuzmining/minezcash-site)**: source for [minezcash.org](https://minezcash.org). It keeps a copy of `data/pools.yaml` from this repo.
 
 ## Related work
 
@@ -71,4 +71,4 @@ minezcash/
 
 ## Disclaimers
 
-MineZcash is an independent community project. It is not affiliated with or endorsed by ZODL, the Electric Coin Company, the Zcash Foundation, Shielded Labs, Zcash Community Grants or Bootstrap. It is also **not affiliated with the @mineZcash account on X.** Nothing here is financial, tax or legal advice.
+MineZcash is an independent community project. It is not affiliated with or endorsed by ZODL, the Electric Coin Company, Shielded Labs, Zcash Community Grants or Bootstrap. It is also **not affiliated with the @mineZcash account on X.** Nothing here is financial, tax or legal advice.
