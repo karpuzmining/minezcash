@@ -7,7 +7,7 @@ MineZEC is an open, neutral, community project that teaches people how to mine Z
 ## Why this exists
 
 > "Zcash has invested heavily in making the ownership and transfer of money private. We believe the next step is making the independent acquisition of that money more accessible. Residential mining is not merely a means of securing the network or generating income; it is a permissionless on-ramp into the Zcash economy. Our goal is to provide the education, open-source software and infrastructure necessary to make that on-ramp accessible to everyone."
-> — Ryan Blass (@karpuzmining)
+> — @karpuzmining
 
 - **Privacy starts with acquisition.** Shielded transactions hide sender, receiver and amount, but coins that first pass through an identity-linked purchase carry that history. Mining earns ZEC directly from the protocol, with no counterparty.
 - **Home mining is possible, but the know-how is scattered.** Pool lists, wallet guides, protocol specs (ZIPs) and hardware specs all live in different places. When we started, we didn't find a single neutral guide for home miners that also covers private payouts. <!-- TODO(verify): confirm with a short landscape review before citing as fact in the grant -->
@@ -66,8 +66,8 @@ minezec/
 
 - **Zakura node / Umbrel solo-mining app**: infrastructure follow-on, a one-click solo-mining app. Planned as a separate grant (see [`docs/ROADMAP.md`](docs/ROADMAP.md)). `TODO(Ryan): link`
 - **ZecPass / Passport Prime signer**: related work only, not part of MineZEC. `TODO(Ryan): link`
-- **Mujina firmware (with Mining Dev) and the Hashboard app**: Ryan's existing open-source mining work. `TODO(Ryan): links`
-- **Karpuz Mining**: Ryan's home-mining YouTube channel and community. https://www.youtube.com/@karpuzmining
+- **Mujina firmware (with Mining Dev) and the Hashboard app**: @karpuzmining's existing open-source mining work. `TODO(Ryan): links`
+- **Karpuz Mining**: @karpuzmining's home-mining YouTube channel and community. https://www.youtube.com/@karpuzmining
 
 ## Disclaimers
 
