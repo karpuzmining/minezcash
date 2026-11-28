@@ -1,8 +1,8 @@
-# MineZcash
+# MineZEC
 
 **Zcash mining can be done from home, and it is foundational to the Zcash privacy stack.**
 
-MineZcash is an open, neutral, community project that teaches people how to mine Zcash (ZEC) at home. It covers hardware, power and cooling, pools that don't require accounts or KYC, solo mining on your own node, and how to receive rewards privately. The public face of the project is the guide site at **minezcash.org** (source in a separate repo, [`minezcash-site`](#related-repositories)).
+MineZEC is an open, neutral, community project that teaches people how to mine Zcash (ZEC) at home. It covers hardware, power and cooling, pools that don't require accounts or KYC, solo mining on your own node, and how to receive rewards privately. The public face of the project is the guide site at **minezec.org** (source in a separate repo, [`minezec-site`](#related-repositories)).
 
 ## Why this exists
 
@@ -17,7 +17,7 @@ MineZcash is an open, neutral, community project that teaches people how to mine
 
 | Area | What it is |
 | --- | --- |
-| **Guide site** (minezcash.org) | An 8-chapter mining guide written for home miners first |
+| **Guide site** (minezec.org) | An 8-chapter mining guide written for home miners first |
 | **Pool directory** | Pools that don't require accounts or KYC are listed first, with shielded-payout support shown. Data lives in [`data/pools.yaml`](data/pools.yaml) with per-field verification flags |
 | **Solo-mining guide** | Running your own full node (e.g. Zebra) and mining without a pool |
 | **Calculator** | A transparent, formula-based revenue/cost estimator. Estimates only, never a promise of returns |
@@ -38,7 +38,7 @@ Out of scope: running a pool, custody of anyone's funds, price or profit predict
 ## Repository layout
 
 ```
-minezcash/
+minezec/
 ├── README.md              # this file
 ├── LICENSE                # MIT
 ├── CONTRIBUTING.md        # how to add or correct pools, hardware, guide content
@@ -60,15 +60,15 @@ minezcash/
 
 ## Related repositories
 
-- **[`minezcash-site`](https://github.com/karpuzmining/minezcash-site)**: source for [minezcash.org](https://minezcash.org). It keeps a copy of `data/pools.yaml` from this repo.
+- **[`minezec-site`](https://github.com/karpuzmining/minezec-site)**: source for [minezec.org](https://minezec.org). It keeps a copy of `data/pools.yaml` from this repo.
 
 ## Related work
 
 - **Zakura node / Umbrel solo-mining app**: infrastructure follow-on, a one-click solo-mining app. Planned as a separate grant (see [`docs/ROADMAP.md`](docs/ROADMAP.md)). `TODO(Ryan): link`
-- **ZecPass / Passport Prime signer**: related work only, not part of MineZcash. `TODO(Ryan): link`
+- **ZecPass / Passport Prime signer**: related work only, not part of MineZEC. `TODO(Ryan): link`
 - **Mujina firmware (with Mining Dev) and the Hashboard app**: Ryan's existing open-source mining work. `TODO(Ryan): links`
 - **Karpuz Mining**: Ryan's home-mining YouTube channel and community. https://www.youtube.com/@karpuzmining
 
 ## Disclaimers
 
-MineZcash is an independent community project. It is not affiliated with or endorsed by ZODL, the Electric Coin Company, Shielded Labs, Zcash Community Grants or Bootstrap. It is also **not affiliated with the @mineZcash account on X.** Nothing here is financial, tax or legal advice.
+MineZEC is an independent community project. It is not affiliated with or endorsed by ZODL, the Electric Coin Company, Shielded Labs, Zcash Community Grants or Bootstrap. It is also **not affiliated with the @mineZcash account on X.** Nothing here is financial, tax or legal advice.

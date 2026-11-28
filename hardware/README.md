@@ -1,6 +1,6 @@
 # hardware/
 
-The MineZcash reference home setup: an educational build that demonstrates home setup and management.
+The MineZEC reference home setup: an educational build that demonstrates home setup and management.
 
 - `parts-list.md`: what was used, with sources (placeholder until the build in Milestone 1)
 - `duct-drawings/`: inline fan and ductwork drawings (placeholder)

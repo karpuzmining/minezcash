@@ -4,8 +4,8 @@ Dates are targets. Milestones are shaped to match grant deliverables (see [GRANT
 
 ## Phase 0: Foundation (now → Mon Dec 7, 2026)
 
-- [ ] Public repos: `minezcash` (this one) and `minezcash-site`
-- [ ] minezcash.org live with **Chapter 1** of the guide, the pool directory and the calculator
+- [ ] Public repos: `minezec` (this one) and `minezec-site`
+- [ ] minezec.org live with **Chapter 1** of the guide, the pool directory and the calculator
 - [ ] `data/pools.yaml` seeded from verified research
 - [ ] File the Zcash Community Grants (ZCG) application: GitHub issue plus forum post. Planned filing date: **Mon Dec 7, 2026**
 
@@ -38,7 +38,7 @@ Dates are targets. Milestones are shaped to match grant deliverables (see [GRANT
 ## Phase 4: Follow-on infrastructure (target Q1 2027 application)
 
 - [ ] **Zakura Umbrel solo-mining app**: a one-click way to run a node and solo mine from a home server. Proposed for the Zcash coinholder-directed grants program, which pays retroactively after the work is done. Draft budget: ~$17.8k (TODO: itemize).
-- Shielded-coinbase mining from home is a *future goal* that this infrastructure makes possible. It's out of MineZcash's own scope.
+- Shielded-coinbase mining from home is a *future goal* that this infrastructure makes possible. It's out of MineZEC's own scope.
 
 ## Ongoing commitments
 

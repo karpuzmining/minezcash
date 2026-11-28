@@ -2,12 +2,12 @@
 
 > **Status:** DRAFT, not submitted. Primary target: **Zcash Community Grants (ZCG)**.
 > Process (per Idea Bot, confirm against the current ZCG template): application filed as a GitHub issue plus a forum post, paid in ZEC per milestone, with monthly forum updates.
-> Planned filing: **Mon Dec 7, 2026**, once minezcash.org is live with Chapter 1.
+> Planned filing: **Mon Dec 7, 2026**, once minezec.org is live with Chapter 1.
 > `TODO(Idea Bot/Ryan): paste the final ZCG template headings here and map the sections below onto them.`
 
 ## 1. Summary
 
-MineZcash is an open guide, open data and an open-source home-mining reference build. Its goal is to show that Zcash can be mined from home, and that mining is a permissionless on-ramp into the Zcash economy and the foundation of its privacy stack.
+MineZEC is an open guide, open data and an open-source home-mining reference build. Its goal is to show that Zcash can be mined from home, and that mining is a permissionless on-ramp into the Zcash economy and the foundation of its privacy stack.
 
 ## 2. Problem
 
@@ -19,7 +19,7 @@ MineZcash is an open guide, open data and an open-source home-mining reference b
 
 ## 3. Solution
 
-- **minezcash.org**: an 8-chapter guide for home miners, a neutral pool directory (pools that don't require accounts or KYC listed first, shielded-payout support shown, listed not endorsed), a solo-mining guide, hardware comparison and a transparent calculator.
+- **minezec.org**: an 8-chapter guide for home miners, a neutral pool directory (pools that don't require accounts or KYC listed first, shielded-payout support shown, listed not endorsed), a solo-mining guide, hardware comparison and a transparent calculator.
 - **An educational reference build**: a Z15K set up at home with proper electrical work and ducted cooling, documented end to end. The miner is a teaching tool that demonstrates home setup and management. It isn't a request for "a miner for us". Its mining revenue helps cover hosting and ongoing video production. Revenue isn't guaranteed and will fall at the 2028 halving.
 - **A public repository** with the parts list, duct drawings and MIT-licensed configs.
 - **Video and social**: long-form videos and shorts that walk through the build. X and Instagram posts point people to the guide.
@@ -28,7 +28,7 @@ MineZcash is an open guide, open data and an open-source home-mining reference b
 
 | Deliverable | Total |
 | --- | --- |
-| minezcash.org plus the 8-chapter mining guide | 8 chapters |
+| minezec.org plus the 8-chapter mining guide | 8 chapters |
 | Long-form YouTube videos | 6 |
 | YouTube shorts | 12 |
 | Public repo: parts list, duct drawings, MIT-licensed configs | 1 |

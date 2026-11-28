@@ -19,7 +19,7 @@
 | Consensus and issuance | Proof-of-work (Equihash 200,9) |
 | **Permissionless acquisition** | **Mining: pools that don't require accounts or KYC, or solo** |
 
-Zero-knowledge proofs protect what you do with ZEC. Mining is a way to acquire ZEC that doesn't depend on any intermediary. MineZcash exists to make that bottom layer understandable and practical for ordinary people.
+Zero-knowledge proofs protect what you do with ZEC. Mining is a way to acquire ZEC that doesn't depend on any intermediary. MineZEC exists to make that bottom layer understandable and practical for ordinary people.
 
 ## Two paths, presented equally
 

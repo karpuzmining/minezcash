@@ -1,6 +1,6 @@
 # data/
 
-`pools.yaml` is the source of truth for the pool directory on minezcash.org.
+`pools.yaml` is the source of truth for the pool directory on minezec.org.
 
 - **Listed, not endorsed.** Order: pools that don't require accounts or KYC first, then account-required pools, then solo.
 - `account_required`, `shielded_payouts`, `scheme`, `fee`, `min_payout_zec`, `stratum`, `regions`, `tor_friendly`, `share_snapshot`.

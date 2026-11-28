@@ -1,4 +1,4 @@
-# Contributing to MineZcash
+# Contributing to MineZEC
 
 Thanks for helping make Zcash mining accessible.
 
@@ -16,7 +16,7 @@ Thanks for helping make Zcash mining accessible.
 3. In the PR description, add the URLs and the exact quotes you relied on.
 
 ## Guide content
-Open an issue first for new chapters or large changes. Small fixes can go straight to a PR (site text lives in the `minezcash-site` repo).
+Open an issue first for new chapters or large changes. Small fixes can go straight to a PR (site text lives in the `minezec-site` repo).
 
 ## License
 By contributing, you agree that your contributions are licensed under the MIT License (see LICENSE).

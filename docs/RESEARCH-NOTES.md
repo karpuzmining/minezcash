@@ -1,4 +1,4 @@
-# Research notes and sources (from the minezcash.org mockup research, Nov 2026)
+# Research notes and sources (from the minezec.org mockup research, Nov 2026)
 
 ## Style reference
 - z.cash homepage (curl). Elementor globals: accent #F3B724, primary #000, secondary #271219, text #141529, warm greys #F3F1EF/#E3DED7/#797576. Fonts are Inter (uppercase 700 headings) and DM Serif Display. The mockup uses its own hexagon "Z" mark, not the Zcash logo files.
